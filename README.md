@@ -9,12 +9,12 @@ There are no enemies, timers, or scores. The only goal is to keep riding and to 
 
 Place	Theme	Person you meet	Possible gifts
 
-1	The village	Childhood and curiosity:	The postman	A brass key, a pressed marigold
+1.	The village	Childhood and curiosity:	The postman	A brass key, a pressed marigold
 
-2	The school town	Learning and friendship:	The teacher	A worn pencil, a folded note
+2.	The school town	Learning and friendship:	The teacher	A worn pencil, a folded note
 
-3	The city	Ambition and belonging:	The street musician	A concert ticket, a tram ticket
+3.	The city	Ambition and belonging:	The street musician	A concert ticket, a tram ticket
 
-4	The coast	Loss and letting go:	The fisherman	A sea shell, a knotted rope
+4.	The coast	Loss and letting go:	The fisherman	A sea shell, a knotted rope
 
-5	The hill	Reflection and kindness:	The old gardener	A handful of seeds, a small lantern
+5.	The hill	Reflection and kindness:	The old gardener	A handful of seeds, a small lantern
