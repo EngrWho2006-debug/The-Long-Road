@@ -61,3 +61,14 @@ python -m http.server 8000
 npx serve .
 
 Then visit http://localhost:8000/the-long-road.html.
+
+---
+## Built with
+
+HTML, CSS, and vanilla JavaScript
+
+Three.js r128 (loaded from cdnjs)
+
+Web Audio API for sound
+
+Google Fonts: IM Fell English and Special Elite
