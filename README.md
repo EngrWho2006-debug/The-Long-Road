@@ -33,3 +33,16 @@ Gentle sound: a procedural bicycle bell and a wind that rises as you speed up, m
 Plays anywhere: keyboard controls on desktop and on-screen buttons on touch devices
 
 One file: a single HTML file with no build step
+
+---
+## Controls
+
+Action	               Keyboard	                               Touch
+
+Pedal	                  W or ↑	                            Pedal button
+
+Steer	               A / D or ← / →	                       ‹ and › buttons
+
+Ring the bell	          Space	                              Bell button
+
+
