@@ -18,3 +18,18 @@ Place	Theme	Person you meet	Possible gifts
 4.	The coast	Loss and letting go:	The fisherman	A sea shell, a knotted rope
 
 5.	The hill	Reflection and kindness:	The old gardener	A handful of seeds, a small lantern
+
+---
+## Features
+
+Vintage look: sepia color grading, animated film grain, a vignette, flat-shaded low-poly models, and paper-style dialogue cards
+
+A day that becomes a lifetime: the sky moves from morning gold to sunset across the whole ride, and each chapter has its own landscape
+
+Choices that matter: your answers decide the gifts in your basket and the wording of the final letter
+
+Gentle sound: a procedural bicycle bell and a wind that rises as you speed up, made with the Web Audio API (no audio files)
+
+Plays anywhere: keyboard controls on desktop and on-screen buttons on touch devices
+
+One file: a single HTML file with no build step
