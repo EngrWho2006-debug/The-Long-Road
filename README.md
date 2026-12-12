@@ -37,12 +37,9 @@ One file: a single HTML file with no build step
 ---
 ## Controls
 
-| Action	       |        Keyboard	       |          Touch            |
-|                |                         |                           |
-| Pedal	         |         W or ↑	         |        Pedal button       |
-|                |                         |                           |
-| Steer	         |     A / D or ← / →	     |       ‹ and › buttons     |
-|                |                         |                           |
-| Ring the bell	 |        Space	           |         Bell button       |
-
+| Action | Keyboard | Touch |
+|:---|:---:|:---:|
+| Pedal | W or ↑ | Pedal button |
+| Steer | A / D or ← / → | ‹ and › buttons |
+| Ring the bell | Space | Bell button |
 
