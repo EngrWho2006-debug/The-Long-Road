@@ -43,3 +43,21 @@ One file: a single HTML file with no build step
 | Steer | A / D or ← / → | ‹ and › buttons |
 | Ring the bell | Space | Bell button |
 
+---
+## Run it
+
+Save the-long-road.html anywhere on your computer.
+
+Open it in a modern browser (Chrome, Edge, Firefox, or Safari).
+
+You need an internet connection the first time, because Three.js and the fonts load from a CDN.
+If your browser blocks anything when opening the file directly, serve the folder locally instead:
+
+bash
+# Python
+python -m http.server 8000
+
+# or Node
+npx serve .
+
+Then visit http://localhost:8000/the-long-road.html.
